@@ -1,0 +1,10 @@
+
+theme = rose-pine-moon
+background-opacity = 0.85
+background-blur = false
+confirm-close-surface = false
+
+shell-integration-features = no-cursor, no-sudo, no-title
+gtk-titlebar = false
+
+keybind = compose = unbind
